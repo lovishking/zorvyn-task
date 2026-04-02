@@ -125,6 +125,7 @@ Use header:
 
 - This `README.md` includes setup, auth, endpoint list, filters, and behavior notes.
 - See `API_DOCUMENTATION.md` for endpoint-focused reference docs.
+- Generated Postman files are available in `postman/Finance_Backend_API.postman_collection.json` and `postman/Finance_Backend_Local.postman_environment.json`.
 
 ### Users (Admin only)
 

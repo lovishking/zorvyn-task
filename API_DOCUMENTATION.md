@@ -318,3 +318,28 @@ Test coverage areas include:
 - Token auth is prioritized for lightweight API consumption
 - Session auth is included for easy browsable API use
 - API documentation is maintained as version-controlled markdown
+
+## 17. Postman Collection (Generated)
+
+Generated Postman files:
+- postman/Finance_Backend_API.postman_collection.json
+- postman/Finance_Backend_Local.postman_environment.json
+
+Import steps:
+1. Open Postman.
+2. Click Import.
+3. Import both JSON files from the postman folder.
+4. Select environment: Finance Backend Local.
+
+How to use:
+1. Run Auth -> Get Token.
+2. The test script stores the token into auth_token automatically.
+3. Run any protected endpoint (Users, Financial Records, Dashboard).
+
+Collection variables included:
+- base_url (default: http://127.0.0.1:8000)
+- auth_token
+- username
+- password
+- user_id
+- record_id
