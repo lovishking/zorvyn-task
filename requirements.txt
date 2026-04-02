@@ -1,0 +1,5 @@
+Django==6.0.3
+djangorestframework==3.17.1
+django-filter==25.2
+psycopg[binary]==3.3.3
+python-dotenv==1.1.1
